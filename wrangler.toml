@@ -1,0 +1,19 @@
+name = "telegram-spam-bot-new"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+# 启用 Cloudflare Workers 日志
+[observability.logs]
+enabled = true
+invocation_logs = true
+
+# 环境变量（生产环境使用 wrangler secret 设置）
+[vars]
+# BOT_TOKEN = "8781134551:AAFkv4yeo25FKofg0gJRpRaaeH1fpqxm9w8"
+# ADMIN_USER_IDS = "8065565356"
+
+# D1 数据库绑定
+[[d1_databases]]
+binding = "DB"
+database_name = "telegram-spam-bot-db"
+database_id = "92ae1ba2-257c-4d85-bb46-a2077bbc4c28"
